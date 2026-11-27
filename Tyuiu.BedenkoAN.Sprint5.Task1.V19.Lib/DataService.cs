@@ -15,7 +15,7 @@ namespace Tyuiu.BedenkoAN.Sprint5.Task1.V19.Lib
             }
             double y;
             string strY;
-            for (int i = startValue; i<stopValue; i++)
+            for (int i = startValue; i<=stopValue; i++)
             {
                 y = Math.Sin(i)+2/(3*i+0.5)-2*Math.Cos(i)*2*i;
                 y = Math.Round(y, 2);
