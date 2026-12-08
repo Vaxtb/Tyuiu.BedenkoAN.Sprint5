@@ -22,9 +22,9 @@ namespace Tyuiu.BedenkoAN.Sprint5.Task3.V13
             Console.WriteLine("***************************************************************************");
 
             string res = ds.SaveToFileTextData(x);
-            string y = "";
+            string y = "g";
 
-            Console.WriteLine("Файл " + res);
+            Console.WriteLine("Файл " + res + y);
             Console.WriteLine("Создан!");
             Console.ReadKey();
 
